@@ -1,5 +1,4 @@
 import { launch } from "./browser.mjs";
-import sharp from "sharp";
 const b = await launch();
 for (const [width, height] of [
   [1440, 900],

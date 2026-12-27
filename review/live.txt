@@ -1,0 +1,22 @@
+https://andyttc05.github.io/csess-impossible-geometry/
+27280 finite projected configurations with a lower contact face
+Chromium 160.0.8195.44 live
+1440 × 900 layout passed, ready check at 1964 ms
+Drag, reset, four distinct frames and intermediate motion passed
+Play, pause, expand, Escape, wheel limits and arrow key passed
+Dialogs, anchor navigation, construction drawings, letter link, study slider and image decoding passed
+390 × 844 layout passed, ready check at 1576 ms
+Touch drag and pinch passed in Chromium emulation
+Reduced motion and tap selection passed
+820 × 1180 layout passed, ready check at 1649 ms
+1280 × 800 layout passed, ready check at 1910 ms
+Canvas unavailable fallback passed
+WebKit 27.2 live
+1440 × 900 layout passed, ready check at 2598 ms
+Drag, reset, four distinct frames and intermediate motion passed
+Play, pause, expand, Escape, wheel limits and arrow key passed
+Dialogs, anchor navigation, construction drawings, letter link, study slider and image decoding passed
+390 × 844 layout passed, ready check at 2767 ms
+Reduced motion and tap selection passed
+820 × 1180 layout passed, ready check at 2109 ms
+No HTTP errors, console errors or uncaught exceptions observed
