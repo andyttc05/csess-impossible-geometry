@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CSESS — Beyond Dimensions</title>
+    <meta
+      name="description"
+      content="An impossible geometry for a new perspective. Turn a folded CSESS monogram and discover three letters in its surfaces."
+    />
+    <meta name="theme-color" content="#faf7f2" />
+    <link rel="icon" href="assets/mark.svg" />
+    <link
+      rel="preload"
+      href="assets/sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="main.js"></script>
+    <noscript
+      ><style>
+        .views,
+        .tools,
+        .hint,
+        nav,
+        .slider,
+        canvas,
+        #trace {
+          display: none;
+        }
+      </style></noscript
+    >
+  </head>
+  <body>
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M12 2v19m-7-7 7 7 7-7" />
+      </symbol>
+      <symbol id="diagonal" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M5 5h14v14" />
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path d="M7 4.5v15L19.5 12z" />
+      </symbol>
+      <symbol id="pause" viewBox="0 0 24 24">
+        <path d="M9 5v14m6-14v14" stroke-width="2.5" />
+      </symbol>
+      <symbol id="reset" viewBox="0 0 24 24">
+        <path d="M4 10a8.2 8.2 0 1 1 2.1 8M4 4v6h6" />
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" />
+      </symbol>
+      <symbol id="exit" viewBox="0 0 24 24">
+        <path d="M4 10h6V4m4 0v6h6m0 4h-6v6m-4 0v-6H4" />
+      </symbol>
+      <symbol id="orbit" viewBox="0 0 42 24">
+        <path
+          d="M13 18C6 17 2 14 2 11c0-4.3 8.6-8 19-8s19 3.7 19 8-8.6 8-19 8h-2m4-4-4 4 4 4"
+        />
+        <circle cx="21" cy="11" r="2" fill="currentColor" />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24">
+        <path d="m5 5 14 14M5 19 19 5" />
+      </symbol>
+    </svg>
+    <main>
+      <section class="hero" id="encounter" aria-label="The encounter">
+        <header>
+          <a class="brand" href="#encounter" aria-label="CSESS home"
+            ><img src="assets/mark.svg" alt="" />CSESS</a
+          >
+          <nav>
+            <button data-open="about">About</button
+            ><button data-open="index">
+              Index <svg><path d="M1 8h22M1 16h22" /></svg>
+            </button>
+          </nav>
+        </header>
+        <div id="stage">
+          <img
+            class="fallback"
+            fetchpriority="low"
+            src="assets/signature.webp"
+            alt="An angular violet band folded into an interlocking C and S"
+          />
+          <canvas
+            id="art"
+            aria-label="CSESS sculpture. Drag or use arrow keys to turn. Pinch or press plus and minus to zoom. Home resets the view."
+            tabindex="0"
+          ></canvas>
+          <div id="hit"></div>
+        </div>
+        <div class="intro">
+          <div class="copy">
+            <h1>Beyond<br />Dimensions</h1>
+            <p>An impossible geometry<br />for a new perspective.</p>
+          </div>
+          <div class="views" role="group" aria-label="Perspective">
+            <button data-pose="0" aria-pressed="true">Signature</button>
+            <button data-pose="1" aria-pressed="false">C</button>
+            <button data-pose="2" aria-pressed="false">S</button>
+            <button data-pose="3" aria-pressed="false">E</button>
+          </div>
+        </div>
+        <div class="bottom">
+          <a href="#illusion" class="scroll"
+            ><svg><use href="#arrow" /></svg>Scroll to explore</a
+          >
+          <div class="hint">
+            <svg><use href="#orbit" /></svg>Drag to rotate
+          </div>
+          <div class="tools">
+            <button id="auto" title="Play orbit" aria-label="Play orbit">
+              <svg><use href="#play" /></svg>
+            </button>
+            <button
+              id="home"
+              title="Reset to signature"
+              aria-label="Reset to signature"
+            >
+              <svg><use href="#reset" /></svg>
+            </button>
+            <button
+              id="full"
+              title="Expand artwork"
+              aria-label="Expand artwork"
+            >
+              <svg><use href="#expand" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="illusion" class="room">
+        <div class="eyebrow">
+          02 <span></span> The illusion<button
+            type="button"
+            id="trace"
+            aria-pressed="false"
+          >
+            Show construction
+          </button>
+        </div>
+        <div class="duo">
+          <h2>Follow the fold.</h2>
+          <p>
+            Start at the top. Trace the dark face to the left. At the corner,
+            the width of the ribbon becomes the depth of a wall. Keep going and
+            the inside becomes the outside.
+          </p>
+        </div>
+        <div class="details">
+          <figure>
+            <img
+              loading="lazy"
+              src="assets/seam.webp"
+              alt="Close-up of the left face changing direction"
+            />
+            <figcaption>01 &nbsp; The turning edge</figcaption>
+          </figure>
+          <figure>
+            <img
+              loading="lazy"
+              src="assets/overlap.webp"
+              alt="Lavender underside crossing the violet inner ridge"
+            />
+            <figcaption>02 &nbsp; The overlap</figcaption>
+          </figure>
+          <figure>
+            <img
+              loading="lazy"
+              src="assets/return.webp"
+              alt="Two folds meeting at a bright lower ridge"
+            />
+            <figcaption>03 &nbsp; The return</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="perspectives" class="room">
+        <div class="eyebrow">03 <span></span> Multiple perspectives</div>
+        <div class="duo">
+          <h2>Hidden in plain sight.</h2>
+          <p>
+            The outer band opens into a C. Pull the ends apart to find the S. In
+            the E, a third arm unfolds from behind the wall. Select a letter to
+            see the change.
+          </p>
+        </div>
+        <div class="letters">
+          <button data-go="1">
+            <img loading="lazy" src="assets/c.webp" alt="C" /><span
+              >Outer band <svg><use href="#diagonal" /></svg
+            ></span>
+          </button>
+          <button data-go="2">
+            <img loading="lazy" src="assets/s.webp" alt="S" /><span
+              >Long turn <svg><use href="#diagonal" /></svg
+            ></span>
+          </button>
+          <button data-go="3">
+            <img loading="lazy" src="assets/e.webp" alt="E" /><span
+              >Hidden arm <svg><use href="#diagonal" /></svg
+            ></span>
+          </button>
+        </div>
+      </section>
+      <section id="experiment" class="room">
+        <div class="eyebrow">04 <span></span> The experiment</div>
+        <div class="duo">
+          <h2>Four ways to fold.</h2>
+          <p>
+            Turn the studies together. Each puts a different connection to the
+            test. The third keeps the silhouette of the monogram while letting
+            its surfaces trade places.
+          </p>
+        </div>
+        <div class="studies">
+          <figure>
+            <canvas><img src="assets/study-0.svg" alt="Study 1" /></canvas
+            ><noscript><img src="assets/study-0.svg" alt="Study 1" /></noscript>
+            <figcaption>A &nbsp; Three corners</figcaption>
+          </figure>
+          <figure>
+            <canvas><img src="assets/study-1.svg" alt="Study 2" /></canvas
+            ><noscript><img src="assets/study-1.svg" alt="Study 2" /></noscript>
+            <figcaption>B &nbsp; Paired hooks</figcaption>
+          </figure>
+          <figure>
+            <canvas><img src="assets/study-2.svg" alt="Study 3" /></canvas
+            ><noscript><img src="assets/study-2.svg" alt="Study 3" /></noscript>
+            <figcaption>C &nbsp; Folded strip</figcaption>
+          </figure>
+          <figure>
+            <canvas><img src="assets/study-3.svg" alt="Study 4" /></canvas
+            ><noscript><img src="assets/study-3.svg" alt="Study 4" /></noscript>
+            <figcaption>D &nbsp; Hinged rings</figcaption>
+          </figure>
+        </div>
+        <label class="slider"
+          >−30°
+          <input
+            aria-label="Turn the four studies"
+            type="range"
+            min="-30"
+            max="30"
+            value="0"
+          />
+          +30°</label
+        >
+      </section>
+      <section id="identity" class="room">
+        <div class="eyebrow">05 <span></span> The identity</div>
+        <div class="duo">
+          <h2>Back to the mark.</h2>
+          <p>
+            The original keeps two bands apart. A pale underside now bridges the
+            gap above the S. The lower point shifts left to balance the inner
+            arm. A single-colour version opens the gap again for small prints.
+          </p>
+        </div>
+        <div class="identity-grid">
+          <figure>
+            <div>
+              <img
+                loading="lazy"
+                src="assets/original.webp"
+                alt="Original purple logo and wordmark"
+              />
+            </div>
+            <figcaption>Original</figcaption>
+          </figure>
+          <figure>
+            <div>
+              <img
+                loading="lazy"
+                src="assets/mark.svg"
+                alt="Refined CSESS monogram"
+              />
+            </div>
+            <figcaption>
+              Refined <a href="assets/mark.svg" download>SVG</a
+              ><a href="assets/mark.png" download>PNG</a>
+            </figcaption>
+          </figure>
+          <figure>
+            <div>
+              <img
+                loading="lazy"
+                src="assets/reverse.svg"
+                alt="Single colour mark on plum"
+              />
+            </div>
+            <figcaption>
+              Single colour <a href="assets/ink.svg" download>SVG</a
+              ><a href="assets/ink.png" download>PNG</a>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="palette">
+          <span>#491779</span><span>#7842B1</span><span>#9259C9</span
+          ><span>#B487E1</span><span>#D8BDF2</span>
+        </div>
+      </section>
+      <footer>
+        <div>One identity.<br />Infinite perspectives.</div>
+        <a class="scroll" href="#encounter"
+          >Back to the sculpture <svg><use href="#arrow" /></svg
+        ></a>
+      </footer>
+    </main>
+    <dialog id="index" aria-label="Exhibition index">
+      <button class="close" aria-label="Close">
+        <svg><use href="#close" /></svg>
+      </button>
+      <div class="eyebrow">Exhibition index</div>
+      <a href="#encounter"><small>01</small>The encounter</a
+      ><a href="#illusion"><small>02</small>The illusion</a
+      ><a href="#perspectives"><small>03</small>Multiple perspectives</a
+      ><a href="#experiment"><small>04</small>The experiment</a
+      ><a href="#identity"><small>05</small>The identity</a>
+    </dialog>
+    <dialog id="about" aria-label="About the exhibition">
+      <button class="close" aria-label="Close">
+        <svg><use href="#close" /></svg>
+      </button>
+      <div class="eyebrow">About the exhibition</div>
+      <h2>Beyond Dimensions</h2>
+      <p>
+        What if a logo could turn a corner that doesn’t exist? This interactive
+        study of the CSESS monogram gives each fold its own sense of depth. As
+        you turn it, the computer keeps neighbouring faces together even where a
+        solid object would split.
+      </p>
+      <p>
+        Drag to turn. Pinch or use + and − to zoom. Choose a perspective with
+        keys 1–4, use the arrows to tilt, and press Home to return.
+      </p>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "csess-impossible-geometry",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4288 -d docs",
+    "test": "node studio/test.mjs",
+    "render": "node studio/render.mjs",
+    "studies": "node studio/studies.mjs",
+    "identity": "node studio/identity.mjs",
+    "movie": "node studio/render.mjs --video",
+    "poster": "node studio/poster.mjs",
+    "sheets": "node studio/sheet.mjs && node studio/morphs.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "6.0.1",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "sharp": "0.35.6"
+  }
+}

@@ -1,0 +1,13 @@
+<svg viewBox="-300 -320 600 640" xmlns="http://www.w3.org/2000/svg">
+<polygon points="67,-52 275,71 275,-26 67,-149" fill="#8b49c3" stroke="#8b49c3" stroke-width=".6"/>
+<polygon points="-90,41 67,-52 67,-149 -90,-56" fill="#9555cc" stroke="#9555cc" stroke-width=".6"/>
+<polygon points="6,-204 248,-60 194,-28 -48,-172" fill="#d8bdf2" stroke="#d8bdf2" stroke-width=".6"/>
+<polygon points="159,187 -90,41 -90,-56 159,90" fill="#491779" stroke="#491779" stroke-width=".6"/>
+<polygon points="-190,103 -26,200 15,176 -150,79" fill="#8141b8" stroke="#8141b8" stroke-width=".6"/>
+<polygon points="-190,-88 -150,-112 -150,79 -190,103" fill="#b98dec" stroke="#b98dec" stroke-width=".6"/>
+<polygon points="-272,-39 -190,-88 -190,103 -272,152" fill="#a574df" stroke="#a574df" stroke-width=".6"/>
+<polygon points="-272,152 -26,297 -26,200 -190,103" fill="#491779" stroke="#491779" stroke-width=".6"/>
+<polygon points="-26,297 159,187 159,90 -26,200" fill="#bd92f1" stroke="#bd92f1" stroke-width=".6"/>
+<polygon points="6,-301 -272,-136 -272,-39 6,-204" fill="#491779" stroke="#491779" stroke-width=".6"/>
+<polygon points="248,-157 6,-301 6,-204 248,-60" fill="#9959d5" stroke="#9959d5" stroke-width=".6"/>
+</svg>
