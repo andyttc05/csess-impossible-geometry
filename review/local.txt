@@ -1,0 +1,33 @@
+http://localhost:4288/
+27280 finite projected configurations with a lower contact face
+Chromium 160.0.8195.44 local
+1440 × 900 layout passed, ready check at 85 ms
+Drag, reset, four distinct frames and intermediate motion passed
+Play, pause, expand, Escape, wheel limits and arrow key passed
+Dialogs, anchor navigation, construction drawings, letter link, study slider and image decoding passed
+390 × 844 layout passed, ready check at 70 ms
+Touch drag and pinch passed in Chromium emulation
+Reduced motion and tap selection passed
+820 × 1180 layout passed, ready check at 64 ms
+1280 × 800 layout passed, ready check at 60 ms
+Canvas unavailable fallback passed
+320 × 568 layout passed, ready check at 70 ms
+568 × 320 layout passed, ready check at 72 ms
+320 × 640 layout passed, ready check at 64 ms
+375 × 667 layout passed, ready check at 68 ms
+412 × 915 layout passed, ready check at 65 ms
+768 × 1024 layout passed, ready check at 66 ms
+1024 × 768 layout passed, ready check at 67 ms
+1280 × 720 layout passed, ready check at 71 ms
+844 × 390 layout passed, ready check at 97 ms
+1920 × 1080 layout passed, ready check at 83 ms
+720 × 740 layout passed, ready check at 70 ms
+WebKit 27.2 local
+1440 × 900 layout passed, ready check at 202 ms
+Drag, reset, four distinct frames and intermediate motion passed
+Play, pause, expand, Escape, wheel limits and arrow key passed
+Dialogs, anchor navigation, construction drawings, letter link, study slider and image decoding passed
+390 × 844 layout passed, ready check at 93 ms
+Reduced motion and tap selection passed
+820 × 1180 layout passed, ready check at 96 ms
+No HTTP errors, console errors or uncaught exceptions observed
